@@ -1,0 +1,12 @@
+#include <string>
+​
+std::string fakeBin(std::string str){
+  for (char& c : str) {
+    if (c < '5') {
+      c = '0';
+    } else {
+      c = '1';
+    }    
+  }
+  return str;
+}
