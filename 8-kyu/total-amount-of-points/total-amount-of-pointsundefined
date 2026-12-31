@@ -1,0 +1,13 @@
+int points(const std::array<std::string, 10>& games) {
+  int pts = 0;
+  for (const std::string& match : games){
+    if (match[0] > match[2]) {
+      pts += 3; 
+    } else if (match[0] < match[2]) {
+      
+    } else {
+        ++pts; 
+    }
+  }
+    return pts;
+}
